@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "herois",
+  "version": "1.0.0",
+  "name": "Herois Originais",
+  "description": "Aneis misticos, armadura voltaica e mascara runica.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.joaodantas.herois.HeroisMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
