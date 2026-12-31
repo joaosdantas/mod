@@ -24,3 +24,4 @@ Instale o Fabric Loader para 1.20.1 e coloque o mod e o Fabric API na pasta `mod
 - Máscara: obsidiana + fragmento de ametista
 "# mod" 
 "# mod" 
+"# mod" 
